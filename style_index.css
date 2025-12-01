@@ -1,0 +1,74 @@
+/* Navbar base */
+.navbar {
+  background: #647cb7;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 50;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Brand */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;          /* ระยะห่างระหว่างรูปกับข้อความ */
+  font-size: 24px;
+  font-weight: bold;
+  color: #f4f4f4;
+}
+
+.brand img {
+  width: 50px;        /* ปรับขนาดได้ตามต้องการ */
+  height: 50px;
+  object-fit: contain;
+}
+
+
+/* Menu */
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: #cfcfcf;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.menu li a:hover {
+  color: #ffffff;
+}
+
+/* Mobile Button */
+.menu-btn {
+  display: none;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+}
